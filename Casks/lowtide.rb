@@ -1,6 +1,6 @@
 cask "lowtide" do
-  version "1.2.0"
-  sha256 "b696d99fde2b275b17a3ca84d10fd4d4b77c72da8d80b5d767d370d68bc21526"
+  version "1.3.0"
+  sha256 "73748b3c04174019bcd1a8c96a5753ae8bde56dd6eee55b475f0259b320827b7"
 
   url "https://github.com/colaH16/LowTide/releases/download/v#{version}/LowTide-#{version}-arm64.zip"
   name "LowTide"
