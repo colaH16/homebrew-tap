@@ -1,10 +1,10 @@
 cask "lowtide" do
-  version "1.0.1"
-  sha256 "3d1580ab901dcac1c88738bce1d66bb5a75bbdb8d94f1612ca69a5616a4424c5"
+  version "1.1.0"
+  sha256 "c3457fe61a68e2a6f9e5cb4618253878afa78f44fd9f852ba3046ffffffbd995"
 
   url "https://github.com/colaH16/LowTide/releases/download/v#{version}/LowTide-#{version}-arm64.zip"
   name "LowTide"
-  desc "Menu bar app that quits chosen apps on Low Data Mode, hotspots or battery"
+  desc "Menu bar app that quits chosen apps and Time Machine backups on limited networks"
   homepage "https://github.com/colaH16/LowTide"
 
   livecheck do
