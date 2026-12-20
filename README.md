@@ -55,29 +55,47 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 
 | Cask | Description |
 |---|---|
+| `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Notarized development build of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Tile Launcher dev channel, currently the same notarized 2.3.0 (86) release as stable. Shares settings. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
-### framerelay@dev
+### FrameRelay
 
-Quit OBS before installing, upgrading or uninstalling. If you already have a manual
-copy of `FrameRelay.plugin`, move it out of `~/Library/Application Support/obs-studio/plugins/`
-before the first install. Keep the backup until you verify the receiver.
+The [stable](Casks/framerelay.rb) and [development](Casks/framerelay@dev.rb)
+channels currently use the same notarized 0.1.0 build 4 ZIP. Its GitHub release
+is marked as a pre-release. Both casks install the receiver for the current
+user and share one plugin path. Choose one channel.
 
-If Homebrew requires trust, review the [cask](Casks/framerelay@dev.rb) and
-run `brew trust --cask colah16/tap/framerelay@dev` to trust just this package.
+Quit OBS before installing, switching, upgrading or uninstalling. If you have a
+manual copy of `FrameRelay.plugin`, move it out of
+`~/Library/Application Support/obs-studio/plugins/` before the first install.
+
+For a new stable installation, review the cask and run the following commands.
+Skip the trust step if Homebrew already trusts the package.
 
 ```sh
-brew install --cask colah16/tap/framerelay@dev
+brew trust --cask colah16/tap/framerelay &&
+brew install --cask colah16/tap/framerelay
 ```
 
-Open OBS and check the build in FrameRelay source properties. The cask installs
-only the receiver for the current user. Download the matching Windows sender from
-the linked pre-release and use it on a trusted, isolated LAN. For later updates
-run `brew upgrade --cask colah16/tap/framerelay@dev`.
+For the development channel, use `framerelay@dev` in both commands.
+To switch from development to stable, quit OBS and run the following commands.
+
+```sh
+brew trust --cask colah16/tap/framerelay &&
+brew fetch --cask colah16/tap/framerelay &&
+brew uninstall --cask colah16/tap/framerelay@dev &&
+brew install --cask colah16/tap/framerelay
+```
+
+To switch back, swap the stable and development cask names in the four commands.
+Open OBS and check the build in FrameRelay source properties. Download the
+[Windows sender](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4)
+and use it on a trusted, isolated LAN. Update the selected channel using
+`brew upgrade --cask colah16/tap/framerelay` or its `@dev` equivalent.
 
 ### tile-launcher@dev
 
