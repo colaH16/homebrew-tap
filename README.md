@@ -56,7 +56,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | Cask | Description |
 |---|---|
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
-| `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.3-dev.8) — Notarized development build 8 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
+| `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.5-dev.10) — Notarized development build 10 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Tile Launcher dev channel, currently the same notarized 2.3.0 (86) release as stable. Shares settings. |
@@ -101,11 +101,15 @@ brew upgrade --cask framerelay@dev
 For stable updates, use `brew upgrade --cask colah16/tap/framerelay`.
 Restart OBS and check the build in FrameRelay source properties. The development
 plugin labels the two versions **Windows Sender** and **macOS OBS Plugin**.
-[Windows sender build 8](https://github.com/colaH16/FrameRelay/releases/download/v0.1.3-dev.8/FrameRelay.exe)
-streams to either channel. With both ends on build 8, open the active source
-properties and click **Edit Windows settings** to change format selection and
-target FPS. Mbps only selects the format. Actual traffic can exceed it. **Save and listen** on Windows grants the allowed address access
-to device names and these settings, including on startup with saved addresses.
+[Windows sender build 10](https://github.com/colaH16/FrameRelay/releases/download/v0.1.5-dev.10/FrameRelay.exe)
+streams to either channel. With both ends on build 10, use **Edit Windows settings**
+and **Save and apply to Windows** to change format selection, target FPS and app
+capture for fullscreen and borderless windows. **Capture mode** shows the actual
+source. Turning app capture off or returning to ordinary windows shares the
+entire primary desktop, including overlays and notifications. Mbps only selects
+the format. Actual traffic can exceed it. **Save and listen** on Windows grants
+the allowed address access to device names and these settings, including on
+startup with saved addresses.
 Use a trusted, isolated LAN. Traffic is unencrypted.
 
 ### tile-launcher@dev
