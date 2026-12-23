@@ -1,6 +1,6 @@
 cask "audioguard@dev" do
-  version "0.1.0,1"
-  sha256 "6686857941044d9b104f2042fe55b7f04e22ff1eb06e5a06c484fc1154ac640a"
+  version "0.1.0,2"
+  sha256 "4d5394ec8ce78bccecef3ff783c04746aee571cca21f01f8c336242c2528898e"
 
   url "https://github.com/colaH16/AudioGuard/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/AudioGuard-#{version.csv.first}-dev.#{version.csv.second}-arm64.zip"
   name "AudioGuard Dev"
@@ -14,14 +14,19 @@ cask "audioguard@dev" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "AudioGuard.app"
+  if appdir.to_s == "/Applications"
+    app "AudioGuard.app", target: "~/Applications/AudioGuard.app"
+  else
+    app "AudioGuard.app"
+  end
 
   uninstall quit: "app.cola16.AudioGuard"
 
   caveats <<~EOS
-    This development cask is for monitoring only. Automatic recovery
-    requires a separate root-owned installation and helper approval.
-    If you have a managed installation, unregister the helper in AudioGuard
-    and remove that installation before switching to this cask.
+    Quit AudioGuard before upgrading. Open the app after upgrading
+    to install, update or remove the optional recovery helper with admin approval.
+    Upgrading or removing this cask does not change the system helper.
+    Before uninstalling, remove the helper in AudioGuard if no longer needed.
+    If you registered a build 1 helper, unregister it in build 1 before switching.
   EOS
 end

@@ -55,7 +55,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 
 | Cask | Description |
 |---|---|
-| `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.1) — Notarized menu bar monitor for Core Audio device queries. Monitoring only through Homebrew. Apple silicon, macOS 14+. |
+| `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.2) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.13-dev.18) — Notarized development build 18 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
@@ -70,9 +70,14 @@ brew install --cask colah16/tap/audioguard@dev
 ```
 
 If Homebrew requires trust, run `brew trust --cask colah16/tap/audioguard@dev`
-and retry. This cask monitors device queries. It does not register the
-privileged recovery helper. Unregister any existing helper in AudioGuard
-and remove the previous installation before switching.
+and retry. Quit AudioGuard before upgrading. Unregister a build 1 helper in
+the old app first if you installed one. The app defaults to `~/Applications`
+and respects an existing custom app directory other than `/Applications`.
+
+Look for **AudioGuard 0.1.0 (2)** above Quit. Use the app menu to install,
+update or remove the optional recovery helper with admin approval. App-only
+upgrades leave the helper in place. Remove the helper before uninstalling
+the app if you no longer need it.
 
 ### FrameRelay
 
