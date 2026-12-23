@@ -1,6 +1,6 @@
 cask "framerelay@dev" do
-  version "0.1.14,19"
-  sha256 "d129f96ffe1f87b3863726f2b9fa9c3243f0b0ca7107df082e391cb52b15c804"
+  version "0.1.15,20"
+  sha256 "4c7990fbdbf68f39118b2e619f6e487791ba1163908c2cecbc4dd369024fea01"
 
   url "https://github.com/colaH16/FrameRelay/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/FrameRelay-#{version.csv.first}-dev.#{version.csv.second}-macOS-arm64.zip"
   name "FrameRelay Dev"
