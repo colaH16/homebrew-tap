@@ -57,7 +57,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 |---|---|
 | `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.3) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
-| `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.13-dev.18) — Notarized development build 18 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
+| `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.14-dev.19) — Notarized development build 19 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Tile Launcher dev channel, currently the same notarized 2.3.0 (86) release as stable. Shares settings. |
@@ -125,8 +125,12 @@ plugin labels the two versions **Windows Sender** and **macOS OBS Plugin**.
 [Windows sender build 10](https://github.com/colaH16/FrameRelay/releases/download/v0.1.5-dev.10/FrameRelay.exe)
 streams to either channel. To pair receiver diagnostics with a sender trace,
 use [Windows sender build 18](https://github.com/colaH16/FrameRelay/actions/runs/51314131013)
-with `--profile`. In the active Build 18 source, click **Start receiver diagnostics (5 min)**.
+with `--profile`. In the active Build 19 source, click **Start receiver diagnostics (5 min)**.
 After **Saved**, look in `~/Library/Logs/FrameRelay/` for the local TSV file.
+
+Build 19 starts in **Inline**. To try the separate delivery worker, select
+**Switch to Split and reconnect** between recordings. Both mode buttons
+interrupt picture and sound immediately. Restarting OBS restores Inline.
 
 With both ends on build 10 or later, use **Edit Windows settings**
 and **Save and apply to Windows** to change format selection, target FPS and app
