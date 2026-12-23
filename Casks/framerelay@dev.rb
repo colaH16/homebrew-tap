@@ -1,6 +1,6 @@
 cask "framerelay@dev" do
-  version "0.1.15,20"
-  sha256 "4c7990fbdbf68f39118b2e619f6e487791ba1163908c2cecbc4dd369024fea01"
+  version "0.1.16,21"
+  sha256 "243ef43579162edfde03fab6bf23397fb7893df1821c7fa86d524bddda3bbe51"
 
   url "https://github.com/colaH16/FrameRelay/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/FrameRelay-#{version.csv.first}-dev.#{version.csv.second}-macOS-arm64.zip"
   name "FrameRelay Dev"
@@ -17,10 +17,17 @@ cask "framerelay@dev" do
 
   artifact "FrameRelay.plugin", target: "~/Library/Application Support/obs-studio/plugins/FrameRelay.plugin"
 
+  uninstall early_script: { executable: "FrameRelayUpgrade.app/Contents/MacOS/FrameRelayUpgrade", args: ["wait"] },
+            quit:         "com.obsproject.obs-studio",
+            script:       { executable: "FrameRelayUpgrade.app/Contents/MacOS/FrameRelayUpgrade", args: ["verify"] }
+
   caveats <<~EOS
     Requires OBS Studio 33 for Apple silicon and macOS 27.3 or later.
-    Quit OBS before installation or upgrade. Move any manually installed
-    FrameRelay.plugin outside the OBS plugins directory before first install.
+    Quit OBS before first install or upgrading from Build 20 or earlier.
+    Upgrades from Build 21 wait for OBS outputs to stop. Keep outputs
+    stopped until the upgrade finishes. Close OBS if status is unknown.
+    Move any manually installed FrameRelay.plugin outside the OBS plugins
+    directory before first install.
     To switch from framerelay, uninstall it first.
     Restart OBS and check the build in FrameRelay source properties.
   EOS
