@@ -55,7 +55,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 
 | Cask | Description |
 |---|---|
-| `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.5) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
+| `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.6) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
@@ -74,16 +74,17 @@ and retry. Quit AudioGuard before upgrading. Unregister a build 1 helper in
 the old app first if you installed one. The app defaults to `~/Applications`
 and respects an existing custom app directory other than `/Applications`.
 
-Look for **AudioGuard 0.1.0 (5)** above Quit. In **ChatGPT 대화 연결 설정…**,
+Look for **AudioGuard 0.1.0 (6)** above Quit. In **ChatGPT 대화 연결 설정…**,
 choose **연결 테스트** to try a conversation link without saving it or
 triggering a recovery. To open AudioGuard at login,
 select **로그인 시 실행** in the menu. This is optional and independent of the
 helper.
 
-After upgrading the app, choose **자동 복구 도우미 업데이트…** in its menu
-and approve the helper update to enable larger diagnostic copies for new
-incidents (up to 50,000 lines and 8 MiB). App-only upgrades leave the
-installed helper unchanged. Remove the optional helper in the app menu
+Build 6 also shows a persistent alert for repeated device query timeouts
+when automatic recovery is paused or disabled. The build 5 helper already
+supports this alert. If you use an older helper, choose **자동 복구 도우미 업데이트…**
+to enable larger diagnostic copies (up to 50,000 lines and 8 MiB).
+App-only upgrades leave the installed helper unchanged. Remove the optional helper in the app menu
 before uninstalling the app if you no longer need it.
 
 ### FrameRelay

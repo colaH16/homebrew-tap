@@ -1,6 +1,6 @@
 cask "audioguard@dev" do
-  version "0.1.0,5"
-  sha256 "d8ade511f92f7926c1523886cc9a17c8b8be01aacd6ae0dc218f5cc927511b2c"
+  version "0.1.0,6"
+  sha256 "65eb07080a0e6ecfe42cc2aaebc1bafb040ef27a97869fc01b99e4cceda5ece2"
 
   url "https://github.com/colaH16/AudioGuard/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/AudioGuard-#{version.csv.first}-dev.#{version.csv.second}-arm64.zip"
   name "AudioGuard Dev"
@@ -25,7 +25,7 @@ cask "audioguard@dev" do
   caveats <<~EOS
     Quit AudioGuard before upgrading. Open the app after upgrading
     to install, update or remove the optional recovery helper with admin approval.
-    Update the helper in the app menu to enable larger diagnostic copies.
+    Build 6 alerts work with the build 5 helper. No helper update is needed.
     Enable launch at login in the app menu if desired.
     Upgrading or removing this cask does not change the system helper.
     Before uninstalling, turn off launch at login and remove any unneeded helper.
