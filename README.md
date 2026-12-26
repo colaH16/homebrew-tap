@@ -60,7 +60,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Tile Launcher dev channel, currently the same notarized 2.3.0 (86) release as stable. Shares settings. |
+| `tile-launcher@dev` | Tile Launcher dev channel: Developer ID signed 2.3.2 (88) test build; not yet notarized. Shares settings. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### AudioGuard
@@ -157,11 +157,10 @@ Use a trusted, isolated LAN. Traffic is unencrypted.
 
 ### tile-launcher@dev
 
-This channel now points to the same Developer ID signed and Apple notarized
-2.3.0 (86) GitHub release ZIP as stable tile-launcher, delivered by the public
-release-asset API without login while the canonical download route returns 504.
-Menu/profile diagnostic
-features are excluded. Company dev users can keep this channel installed:
+This channel points to the Developer ID signed 2.3.2 (88) test build for
+registered-app switching to existing windows on another desktop. It is not yet
+Apple notarized; macOS may require Privacy & Security > Open Anyway on first launch.
+The stable channel remains 2.3.1 (87). Menu/profile diagnostic features are excluded.
 
     brew update
     brew upgrade --cask colah16/tap/tile-launcher@dev
