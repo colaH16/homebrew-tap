@@ -55,6 +55,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 
 | Cask | Description |
 |---|---|
+| `micharbor@dev` | [MicHarbor](https://github.com/colaH16/MicHarbor/releases/tag/v0.1.0-dev.1) — Notarized virtual microphone with a separately installed HAL driver. Apple silicon, macOS 14+. |
 | `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.6) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
@@ -62,6 +63,17 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Tile Launcher dev channel: Developer ID signed 2.3.2 (88) test build; not yet notarized. Shares settings. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
+
+### MicHarbor
+
+```sh
+brew install --cask colah16/tap/micharbor@dev
+```
+
+The app requires `/Applications` or a subdirectory. Use `--appdir=/Applications/Audio` for a custom location. The cask rejects other locations and symbolic links so the system audio service can access the app for sender verification. Follow the
+[driver instructions](https://github.com/colaH16/MicHarbor#installation)
+to install or remove the signed system component with administrator approval.
+Quit MicHarbor before upgrading. App upgrades leave the driver in place.
 
 ### AudioGuard
 
