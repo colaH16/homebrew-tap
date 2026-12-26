@@ -1,6 +1,6 @@
 cask "micharbor@dev" do
-  version "0.1.0,1"
-  sha256 "ef4658839a2ffbcff1fb0d8e3512e385deff1ae5f70702e39e9bbefff04dd600"
+  version "0.1.0,2"
+  sha256 "6786cd5a259a99b712ae1385db865f88a8e941259dc0578c9bab2603c39bf14a"
 
   url "https://github.com/colaH16/MicHarbor/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/MicHarbor-#{version.csv.first}-dev.#{version.csv.second}-arm64.zip"
   name "MicHarbor Dev"
@@ -48,7 +48,7 @@ cask "micharbor@dev" do
 
   caveats <<~EOS
     Use /Applications or a subdirectory without symlinks for --appdir.
-    Install the signed MicHarbor.driver separately as an administrator.
+    Keep the build 1 driver if installed. For a first installation, use admin access.
     Copy it from MicHarbor.app/Contents/Resources to /Library/Audio/Plug-Ins/HAL.
     Restart the Mac if the device does not appear.
     Quit MicHarbor before upgrading. This cask manages only the app.
