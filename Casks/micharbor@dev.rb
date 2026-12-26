@@ -1,6 +1,6 @@
 cask "micharbor@dev" do
-  version "0.1.0,3"
-  sha256 "f0fa6e8264e55b248dcdd68fb3acafbab0eb6cc76e9a5a3d7a822ceecba91da2"
+  version "0.1.0,4"
+  sha256 "dbb52962f258feb57c55ceadc25a641e8b0ee0bea30c8b4e9ae34c2c05e63c0f"
 
   url "https://github.com/colaH16/MicHarbor/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/MicHarbor-#{version.csv.first}-dev.#{version.csv.second}-arm64.zip"
   name "MicHarbor Dev"
