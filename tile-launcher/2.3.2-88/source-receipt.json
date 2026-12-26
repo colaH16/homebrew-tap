@@ -1,0 +1,22 @@
+{
+  "version": "2.3.2",
+  "build": "88",
+  "channel": "dev",
+  "source_revision": "0ff1940e4a4abc10dd459c8ae27afadf03843c3b",
+  "source_base": "863d811c739dc387a43ea816668914a7c5d90b07",
+  "source_patch_sha256": "40125f5cf2fbd871962d3b5f5d73853bb0018bba141a03c6ceeed50560536625",
+  "source_recovery": "Decompress source.patch.gz and apply to the public source-base.txt commit. Includes product changes, tests and release metadata; no app main/tag/release update.",
+  "signing": "developer-id",
+  "notarized": false,
+  "diagnostics": false,
+  "menu_diagnostics": false,
+  "profile_diagnostics": false,
+  "stable_eligible": false,
+  "production_publish_allowed": false,
+  "swift_tests": 381,
+  "python_tests": 30,
+  "claude_final_code_review": "passed",
+  "astra_final_code_review": "passed",
+  "safari_runtime_verified": false,
+  "compressed_source_patch_sha256": "6fdf09f001797b6a4980386ba5cb754fef4847bf26ee51996c549cd1a6884e59"
+}
