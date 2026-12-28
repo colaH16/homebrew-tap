@@ -61,7 +61,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Tile Launcher dev channel, currently the same notarized 2.3.2 (88) release as stable. Shares settings. |
+| `tile-launcher@dev` | Tile Launcher 2.4.0 (89) Finder window test build. Developer ID signed, not notarized. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### MicHarbor
@@ -169,19 +169,21 @@ Use a trusted, isolated LAN. Traffic is unencrypted.
 
 ### tile-launcher@dev
 
-This channel points to the same Developer ID signed and Apple notarized
-2.3.2 (88) GitHub release ZIP as stable tile-launcher. Menu/profile diagnostic
-features are excluded. The update improves registered-app switching to existing
-windows on another desktop.
+Tile Launcher 2.4.0 (89) is signed with Developer ID and has not been notarized.
+The stable channel remains on notarized 2.3.2 (88). Quit Tile Launcher before
+updating the dev channel, then reopen it from its usual location.
 
     brew update
     brew upgrade --cask colah16/tap/tile-launcher@dev
 
-If the unnotarized 2.3.2 (88) dev build is already installed, the version is unchanged.
-Use `brew reinstall --cask colah16/tap/tile-launcher@dev` to receive the notarized ZIP.
-Quit normally before updating and reopen the app afterward. Existing appdir and
-settings are preserved. Both channels share the same app/settings; switch only
-if desired, without --zap. Historical dev-builds assets remain unchanged.
+Choose whether each folder or Trash opens a new Finder window or uses an
+existing window. The choice also applies when opening a subfolder in Finder
+from the overlay. macOS may ask for permission to control Finder. See the
+[2.4.0 test guide](https://github.com/colaH16/homebrew-tap/blob/e34d8afe2c1a0916a3ac951434d3bea812b01334/tile-launcher/2.4.0-89/test-guide.md)
+for first-launch instructions and desktop tests. No diagnostic flags are needed.
+
+Both channels use the same app location and settings. If switching channels,
+uninstall the current cask without `--zap`.
 
 ### xld
 
