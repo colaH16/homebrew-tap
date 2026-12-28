@@ -1,0 +1,22 @@
+{
+  "version": "2.4.0",
+  "build": "89",
+  "channel": "dev",
+  "source_revision": "03affc4363f3a3ec693422dfc9cb5f6314369efc",
+  "source_base": "09091dbc458aa45be0fbee2dac936254d2844f50",
+  "source_patch_sha256": "ac613e2cd62cda8dec446c3b69b5602a7646e5d62cb875d8d39efed7a8f63c16",
+  "compressed_source_patch_sha256": "dee70c61c3872ca3f785882df39b3f34dbea7b34ac35d7a4555bc38e0ba445e3",
+  "source_recovery": "Apply the decompressed source.patch.gz to the public commit identified in source-base.txt.",
+  "signing": "developer-id",
+  "notarized": false,
+  "diagnostics": false,
+  "menu_diagnostics": false,
+  "profile_diagnostics": false,
+  "stable_eligible": false,
+  "production_publish_allowed": false,
+  "swift_tests": 396,
+  "python_tests": 30,
+  "claude_final_code_review": "passed",
+  "astra_final_code_review": "passed",
+  "finder_runtime_verified": false
+}

@@ -1,0 +1,2 @@
+971dccb9aba4fcc10052580ca0fc7e1046548346c56f3e7e721241e67f8bbe69  Tile-Launcher-2.4.0-arm64-unnotarized.zip
+635ab7b1eecb028c7556ef001ea1d2815583eeb93ab87bf7c944dfd9d68aed3c  release-metadata.json
