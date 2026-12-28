@@ -1,9 +1,9 @@
 cask "tile-launcher" do
-  version "2.3.2"
-  sha256 "e8fee2feff6f5716bfbdc141dd0a1cb7b46f5a79cebc91022d903455b3d1f269"
+  version "2.4.0"
+  sha256 "e56a5cd2e51b51a58eb3e868ba3932075512a709404816f6c731e690271f3976"
 
   # Immutable release asset; the query labels the declared version.
-  url "https://api.github.com/repos/colaH16/tile-launcher/releases/assets/946553793?version=#{version.csv.first}",
+  url "https://api.github.com/repos/colaH16/tile-launcher/releases/assets/956918706?version=#{version.csv.first}",
       header: ["Accept: application/octet-stream", "X-GitHub-Api-Version: 2022-11-28"]
   name "Tile Launcher"
   desc "Option-key tile overlay for switching windows, launching apps and running menus"

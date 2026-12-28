@@ -61,7 +61,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Tile Launcher 2.4.0 (90) Finder window test build. Developer ID signed, not notarized. Shares settings with stable. |
+| `tile-launcher@dev` | Same notarized Tile Launcher 2.4.0 (90) release as stable. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### MicHarbor
@@ -169,21 +169,20 @@ Use a trusted, isolated LAN. Traffic is unencrypted.
 
 ### tile-launcher@dev
 
-Tile Launcher 2.4.0 (90) is signed with Developer ID and has not been notarized.
-The stable channel remains on notarized 2.3.2 (88). Quit Tile Launcher before
-updating the dev channel, then reopen it from its usual location.
+Both channels use the same Developer ID signed and Apple notarized
+[Tile Launcher 2.4.0 (90)](https://github.com/colaH16/tile-launcher/releases/tag/v2.4.0).
+Set a Finder window default for all profiles on this Mac. Each folder and the
+Trash can follow it or use its own setting. The same choice applies when you
+open a subfolder in Finder from the overlay.
 
-    brew update
-    brew upgrade --cask colah16/tap/tile-launcher@dev
+Quit Tile Launcher and run `brew update`. If you already have the unnotarized
+2.4.0 (90) test build, reinstall to receive the notarized ZIP at the same version.
 
-Set a Finder window default for all profiles on this Mac. Each folder or Trash
-can follow that default or override it. The choice also applies when opening a subfolder in Finder
-from the overlay. macOS may ask for permission to control Finder. See the
-[2.4.0 test guide](https://github.com/colaH16/homebrew-tap/blob/81a8f99dbfd05e99665d0d482b413b9476798360/tile-launcher/2.4.0-90/test-guide.md)
-for first-launch instructions and desktop tests. No diagnostic flags are needed.
+    brew reinstall --cask colah16/tap/tile-launcher@dev
 
-Both channels use the same app location and settings. If switching channels,
-uninstall the current cask without `--zap`.
+For older dev builds, use `brew upgrade --cask colah16/tap/tile-launcher@dev`.
+Reopen the app from its usual location. Both channels share the same settings.
+If switching channels, uninstall the current cask without `--zap`.
 
 ### xld
 

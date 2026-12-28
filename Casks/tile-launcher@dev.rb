@@ -1,9 +1,10 @@
 cask "tile-launcher@dev" do
   version "2.4.0,90"
-  sha256 "43c853b554106f5b4fa5847ecbd9678981aa062529a12ad1dd9212a0639c3002"
+  sha256 "e56a5cd2e51b51a58eb3e868ba3932075512a709404816f6c731e690271f3976"
 
-  # Immutable dev-builds commit; previous builds remain available.
-  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/81a8f99dbfd05e99665d0d482b413b9476798360/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
+  # Immutable release asset; the query labels the declared version.
+  url "https://api.github.com/repos/colaH16/tile-launcher/releases/assets/956918706?version=#{version.csv.first}",
+      header: ["Accept: application/octet-stream", "X-GitHub-Api-Version: 2022-11-28"]
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"
@@ -22,12 +23,10 @@ cask "tile-launcher@dev" do
 
   # Shares the stable app's settings; intentionally no zap stanza.
   caveats <<~EOS
-    Developer ID signed 2.4.0 (90) test build. This build is not notarized.
-    macOS may require Privacy & Security > Open Anyway on first launch.
-    Tests a Mac-wide Finder window default and per-item overrides.
-    Opening a new window may request permission to control Finder.
-    Diagnostic features are excluded from this public build.
-    Shares settings and the app location with tile-launcher.
-    Switch channels with brew uninstall, without --zap.
+    Both channels use the same notarized Tile Launcher 2.4.0 (90) build.
+    If you installed the unnotarized 2.4.0 (90) test build, run
+      brew reinstall --cask colah16/tap/tile-launcher@dev
+    Both channels share the app location and settings.
+    To switch channels, uninstall without --zap.
   EOS
 end
