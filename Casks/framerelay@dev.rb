@@ -1,6 +1,6 @@
 cask "framerelay@dev" do
-  version "0.1.30,36"
-  sha256 "5e1eca34748f32588da66b601eec819d2ad5bc53203a0d084202464d8b40c8fb"
+  version "0.1.31,37"
+  sha256 "3b50abf56fb5d6d17bee74784e4f47173dd95f35da204fc9f7287e79c13c29f6"
 
   url "https://github.com/colaH16/FrameRelay/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/FrameRelay-#{version.csv.first}-dev.#{version.csv.second}-macOS-arm64.zip"
   name "FrameRelay Dev"
@@ -29,8 +29,9 @@ cask "framerelay@dev" do
     Move any manually installed FrameRelay.plugin outside the OBS plugins
     directory before first install.
     To switch from framerelay, uninstall it first.
-    Build 36 defaults to TCP 42110. Match the port in Windows and OBS.
-    With an older sender, select 52110 if available on Windows.
+    Build 37 adds separate desktop and app cursor controls with Windows build 37.
+    The default TCP port is 42110. Match the port in Windows and OBS.
+    With Windows build 35 or earlier, select 52110 in OBS if available on Windows.
     Restart OBS and check the build in FrameRelay source properties.
   EOS
 end
