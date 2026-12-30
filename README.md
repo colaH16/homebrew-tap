@@ -62,6 +62,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
+| `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.2) — Notarized 0.1.0 build 2 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Same notarized Tile Launcher 2.4.0 (90) release as stable. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
@@ -179,6 +180,27 @@ the format. Actual traffic can exceed it. **Save and listen** on Windows grants
 the allowed address access to device names and these settings, including on
 startup with saved addresses.
 Use a trusted, isolated LAN. Traffic is unencrypted.
+
+### OBS Dock Group
+
+Quit OBS before the first installation. Move any manually installed
+`OBSDockWindow.plugin` out of the user plug-in directory first.
+
+```sh
+brew install --cask colah16/tap/obs-dock-group@dev
+```
+
+Open OBS and use **Tools → 독 모으기…** to group built-in docks in a separate
+window. This development build has been tested in isolation. Verify the layout
+before streaming. No other plug-in is required.
+
+For later builds, use `brew upgrade --cask obs-dock-group@dev` or `brew upgrade`.
+The cask waits for OBS outputs to stop, requests a normal quit at most once,
+and waits for manual closure if necessary. Use `--no-quit` to close OBS yourself.
+If OBS was open at the start, a successful upgrade can reopen it by bundle ID,
+even after manual closure. Launch arguments are not preserved and macOS may
+select another copy. See the [project README](https://github.com/colaH16/obs-dock-group)
+for output limitations, recovery and removal.
 
 ### tile-launcher@dev
 
