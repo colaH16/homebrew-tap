@@ -1,6 +1,6 @@
 cask "framerelay@dev" do
-  version "0.1.31,37"
-  sha256 "3b50abf56fb5d6d17bee74784e4f47173dd95f35da204fc9f7287e79c13c29f6"
+  version "0.1.34,40"
+  sha256 "6c77c525fde6e8cc0e32133470d83eabade0f3bf51c1756c0b414580b26a9990"
 
   url "https://github.com/colaH16/FrameRelay/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/FrameRelay-#{version.csv.first}-dev.#{version.csv.second}-macOS-arm64.zip"
   name "FrameRelay Dev"
@@ -30,6 +30,8 @@ cask "framerelay@dev" do
     directory before first install.
     To switch from framerelay, uninstall it first.
     Build 37 adds separate desktop and app cursor controls with Windows build 37.
+    Build 40 large Split buffers hold up to 36 waiting video frames and 700 ms
+    of audio. Memory grows on use, up to a shared 960,000,000 bytes plugin cap.
     The default TCP port is 42110. Match the port in Windows and OBS.
     With Windows build 35 or earlier, select 52110 in OBS if available on Windows.
     Restart OBS and check the build in FrameRelay source properties.
