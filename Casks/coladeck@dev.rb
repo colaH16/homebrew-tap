@@ -12,7 +12,7 @@ cask "coladeck@dev" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "ColaDeck.app"
   binary "#{appdir}/ColaDeck.app/Contents/MacOS/ColaDeck", target: "coladeck"
