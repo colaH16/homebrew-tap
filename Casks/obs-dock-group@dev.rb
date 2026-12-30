@@ -1,6 +1,6 @@
 cask "obs-dock-group@dev" do
-  version "0.1.0,2"
-  sha256 "e9a530392c975f2101f89db06a5a94fe2901be66961851395e19fc2d16ee5dde"
+  version "0.1.0,3"
+  sha256 "4242a69dc126c5f61683ff68f2887a96eabb9c322ee122abe9c6973029f1abb3"
 
   url "https://github.com/colaH16/obs-dock-group/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/obs-dock-group-#{version.csv.first}-#{version.csv.second}-arm64.zip"
   name "OBS Dock Group"
