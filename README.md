@@ -63,7 +63,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `obs-dock-group` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
-| `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.3) — Notarized 0.1.0 build 3 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
+| `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.4) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Same notarized Tile Launcher 2.4.0 (90) release as stable. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
@@ -197,6 +197,10 @@ Build 4 restores the group on launch, even after closing it or locking docks.
 Missing docks are skipped until the next launch. **Tools → 독 모으기 해제**
 turns off automatic reopening while keeping your layout for later use.
 Test before streaming.
+
+Already using the development cask? Stay on that channel with
+`brew upgrade --cask obs-dock-group@dev`. Both channels currently ship the
+same notarized build 4. New builds arrive on the development channel first.
 
 To switch from the development cask, quit OBS, then run both commands.
 The two channels share one plug-in path. Open the group once after build 3.
