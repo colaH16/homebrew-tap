@@ -1,6 +1,6 @@
 cask "coladeck@dev" do
-  version "0.21.3,29"
-  sha256 "d527ff98228acc9622103129c3b607a164c594ff8c87861457ee81d3c3047a5c"
+  version "0.22.0,30"
+  sha256 "283e6a2b9a8a84fd65eba61df8a084b9b6b60c5b9ce2c609f02ce70acb63a3b1"
 
   url "https://github.com/colaH16/ColaDeck/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/ColaDeck-#{version.csv.first}-dev.#{version.csv.second}-arm64.zip"
   name "ColaDeck Dev"
