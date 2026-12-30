@@ -57,12 +57,25 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 |---|---|
 | `micharbor@dev` | [MicHarbor](https://github.com/colaH16/MicHarbor/releases/tag/v0.1.0-dev.4) — Notarized virtual microphone with a separately installed HAL driver. Apple silicon, macOS 14+. |
 | `audioguard@dev` | [AudioGuard](https://github.com/colaH16/AudioGuard/releases/tag/v0.1.0-dev.6) — Notarized Core Audio monitor with a separately installed recovery helper. Apple silicon, macOS 14+. |
+| `coladeck` | [ColaDeck preview](https://github.com/colaH16/ColaDeck/releases/tag/v0.24.0-dev.32) for Stream Deck MK.2 and Ulanzi D200. Apple Silicon, macOS 14+. |
+| `coladeck@dev` | Development channel for ColaDeck. Both casks install the same app and command, so choose one. |
 | `framerelay` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.0-dev.4) — Stable channel for the OBS receiver, currently using pre-release build 4. Apple silicon, macOS 27.3+, OBS 33. |
 | `framerelay@dev` | [FrameRelay](https://github.com/colaH16/FrameRelay/releases/tag/v0.1.16-dev.21) — Notarized development build 21 of the OBS receiver for Windows HDR video and surround audio. Apple silicon, macOS 27.3+, OBS 33. |
 | `lowtide` | [LowTide](https://github.com/colaH16/LowTide) — Quits chosen apps (Google Drive, OneDrive, …) on Low Data Mode, hotspots or battery. Notarized release from GitHub. Apple Silicon, macOS 13+. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
 | `tile-launcher@dev` | Same notarized Tile Launcher 2.4.0 (90) release as stable. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
+
+### ColaDeck preview
+
+```sh
+brew install --cask colah16/tap/coladeck
+```
+
+The regular cask currently installs a notarized preview. Hardware testing is still in progress.
+[Download the preview ZIP](https://github.com/colaH16/ColaDeck/releases/download/v0.24.0-dev.32/ColaDeck-0.24.0-dev.32-arm64.zip) to install without Homebrew.
+If you already use `coladeck@dev`, you can stay on that channel.
+Do not install both casks together.
 
 ### MicHarbor
 

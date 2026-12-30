@@ -11,6 +11,7 @@ cask "coladeck@dev" do
     skip "Development builds are updated explicitly in this tap"
   end
 
+  conflicts_with cask: "coladeck"
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
