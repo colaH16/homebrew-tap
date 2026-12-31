@@ -1,10 +1,8 @@
 cask "tile-launcher@dev" do
-  version "2.4.0,90"
-  sha256 "e56a5cd2e51b51a58eb3e868ba3932075512a709404816f6c731e690271f3976"
+  version "2.4.1,91"
+  sha256 "516c35455e7728f8ea8d8158a260af599afeb8090db4fe9bfaa06416d06ac5e8"
 
-  # Immutable release asset; the query labels the declared version.
-  url "https://api.github.com/repos/colaH16/tile-launcher/releases/assets/956918706?version=#{version.csv.first}",
-      header: ["Accept: application/octet-stream", "X-GitHub-Api-Version: 2022-11-28"]
+  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/de98120e25bf223bab58e827ac864a92fe9d126d/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"
@@ -23,9 +21,8 @@ cask "tile-launcher@dev" do
 
   # Shares the stable app's settings; intentionally no zap stanza.
   caveats <<~EOS
-    Both channels use the same notarized Tile Launcher 2.4.0 (90) build.
-    If you installed the unnotarized 2.4.0 (90) test build, run
-      brew reinstall --cask colah16/tap/tile-launcher@dev
+    This Developer ID signed diagnostic build is not notarized.
+    Enable menu diagnostics in Settings > General for up to 30 minutes.
     Both channels share the app location and settings.
     To switch channels, uninstall without --zap.
   EOS
