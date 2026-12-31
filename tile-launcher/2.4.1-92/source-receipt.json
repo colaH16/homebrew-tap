@@ -1,0 +1,18 @@
+{
+  "version": "2.4.1",
+  "build": "92",
+  "channel": "dev",
+  "source_revision": "54941fbe3809be4a4196bf126b2567031ad58c39",
+  "source_base": "4c3137a79c139ed3f6cf2bf1d584ba070bea94e2",
+  "source_patch_sha256": "e04a9a5ec17242076b51cb22a0f8fff47519e58ef4b18388aee074de3a453bed",
+  "compressed_source_patch_sha256": "2cb3de816584a5210cf5ff6c8504cb77c4d4976cb96a9caa5d9d1e2abd992b34",
+  "source_recovery": "Apply the decompressed source.patch.gz to the public commit identified in source-base.txt. Build with TILE_LAUNCHER_MENU_EXECUTION_DIAGNOSTICS=1.",
+  "signing": "developer-id",
+  "notarized": false,
+  "diagnostics": true,
+  "menu_execution_diagnostics": true,
+  "menu_capture_diagnostics": false,
+  "profile_diagnostics": false,
+  "stable_eligible": false,
+  "production_publish_allowed": false
+}
