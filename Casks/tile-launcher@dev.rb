@@ -1,8 +1,8 @@
 cask "tile-launcher@dev" do
-  version "2.4.1,92"
-  sha256 "8d4927b52b50ad3172132f75d894a986b5b22e89a990c49d128e337454a76589"
+  version "2.5.0,93"
+  sha256 "e2f16d7ebd56680acb70e28a8c3a478fbf7220e6946888b11a26ebc2d9c59780"
 
-  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/f0bd4fcfb02dc8391d45df7bf6bf341dca478e6e/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
+  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/5e46063fb72d72bb14fdf0ae19a7985a2863aa70/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"
@@ -21,8 +21,9 @@ cask "tile-launcher@dev" do
 
   # Shares the stable app's settings; intentionally no zap stanza.
   caveats <<~EOS
-    This Developer ID signed diagnostic build is not notarized.
-    Enable menu diagnostics in Settings > General for up to 30 minutes.
+    This Developer ID signed trial build is not notarized.
+    Settings > General includes an optional tablet remote with virtual tiles only.
+    Check the certificate fingerprint before trusting the local root on a tablet.
     Both channels share the app location and settings.
     To switch channels, uninstall without --zap.
   EOS

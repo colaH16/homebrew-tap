@@ -65,7 +65,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `obs-dock-group` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.4) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Same notarized Tile Launcher 2.4.0 (90) release as stable. Shares settings with stable. |
+| `tile-launcher@dev` | Signed, unnotarized 2.5.0 (93) tablet remote trial. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### ColaDeck preview
@@ -220,18 +220,18 @@ for output limitations, recovery and removal.
 
 ### tile-launcher@dev
 
-Both channels use the same Developer ID signed and Apple notarized
-[Tile Launcher 2.4.0 (90)](https://github.com/colaH16/tile-launcher/releases/tag/v2.4.0).
-Set a Finder window default for all profiles on this Mac. Each folder and the
-Trash can follow it or use its own setting. The same choice applies when you
-open a subfolder in Finder from the overlay.
+Tile Launcher 2.5.0 (93) is a Developer ID signed, unnotarized trial.
+The tablet remote is off by default. Enable it in Settings → General to test
+six virtual tiles. No real apps, windows or menus are controlled.
+Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/5e46063fb72d72bb14fdf0ae19a7985a2863aa70/tile-launcher/2.5.0-93/test-guide.md)
+before installing a local root certificate on your tablet.
+The stable channel stays on [2.4.0 (90)](https://github.com/colaH16/tile-launcher/releases/tag/v2.4.0).
 
-Quit Tile Launcher and run `brew update`. If you already have the unnotarized
-2.4.0 (90) test build, reinstall to receive the notarized ZIP at the same version.
+Quit Tile Launcher, then run
 
-    brew reinstall --cask colah16/tap/tile-launcher@dev
+    brew update
+    brew upgrade --cask colah16/tap/tile-launcher@dev
 
-For older dev builds, use `brew upgrade --cask colah16/tap/tile-launcher@dev`.
 Reopen the app from its usual location. Both channels share the same settings.
 If switching channels, uninstall the current cask without `--zap`.
 
