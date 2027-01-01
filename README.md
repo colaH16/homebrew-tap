@@ -223,7 +223,7 @@ for output limitations, recovery and removal.
 Tile Launcher 2.5.0 (95) is a Developer ID signed, unnotarized trial.
 The tablet remote is off by default. Use Settings → General or right-click the menu bar icon.
 Reload the tablet web app after upgrading to pick up swipe fixes and device aliases.
-Grant app access on the Mac separately for each trusted tablet, including previously paired devices.
+App access requires separate approval on the Mac for each trusted tablet. Existing grants from build 94 are retained.
 Approved tablets can launch registered apps across all profiles, including future additions.
 Folders, recent windows and menus are outside this trial.
 Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/d04a102a61b23e30cc1a0727048affa4fa2bc528/tile-launcher/2.5.0-95/test-guide.md)
