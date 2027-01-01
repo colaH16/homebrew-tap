@@ -1,6 +1,6 @@
 cask "framerelay@dev" do
-  version "0.1.34,40"
-  sha256 "6c77c525fde6e8cc0e32133470d83eabade0f3bf51c1756c0b414580b26a9990"
+  version "0.1.39,45"
+  sha256 "38894695bed9737e69087e41949f624d707b83b9fd9c19360d8468ef81ac4b58"
 
   url "https://github.com/colaH16/FrameRelay/releases/download/v#{version.csv.first}-dev.#{version.csv.second}/FrameRelay-#{version.csv.first}-dev.#{version.csv.second}-macOS-arm64.zip"
   name "FrameRelay Dev"
@@ -29,6 +29,8 @@ cask "framerelay@dev" do
     Move any manually installed FrameRelay.plugin outside the OBS plugins
     directory before first install.
     To switch from framerelay, uninstall it first.
+    Build 45 adds separate audio and video reconnect controls with Windows
+    build 45. The sender follows changes to the default playback device.
     Build 37 adds separate desktop and app cursor controls with Windows build 37.
     Build 40 large Split buffers hold up to 36 waiting video frames and 700 ms
     of audio. Memory grows on use, up to a shared 960,000,000 bytes plugin cap.
