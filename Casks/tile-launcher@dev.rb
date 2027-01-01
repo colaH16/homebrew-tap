@@ -1,8 +1,8 @@
 cask "tile-launcher@dev" do
-  version "2.5.0,94"
-  sha256 "85a1e41dbd4376c7d07e9aa43187e432d3772b4d5fc39a46af2dd52ff091589c"
+  version "2.5.0,95"
+  sha256 "2035d65bd9a21c27f8aad714ff6d7c198698f359d5b26c767887571a36ad80e5"
 
-  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/8d4e74d4d460d2e1baa7b7ac49ac08f6b97845e3/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
+  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/d04a102a61b23e30cc1a0727048affa4fa2bc528/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"

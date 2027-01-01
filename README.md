@@ -65,7 +65,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `obs-dock-group` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.4) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Signed, unnotarized 2.5.0 (94) tablet app launch trial. Shares settings with stable. |
+| `tile-launcher@dev` | Signed, unnotarized 2.5.0 (95) tablet remote trial with device aliases and swipe fixes. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### ColaDeck preview
@@ -220,12 +220,13 @@ for output limitations, recovery and removal.
 
 ### tile-launcher@dev
 
-Tile Launcher 2.5.0 (94) is a Developer ID signed, unnotarized trial.
+Tile Launcher 2.5.0 (95) is a Developer ID signed, unnotarized trial.
 The tablet remote is off by default. Use Settings → General or right-click the menu bar icon.
+Reload the tablet web app after upgrading to pick up swipe fixes and device aliases.
 Grant app access on the Mac separately for each trusted tablet, including previously paired devices.
 Approved tablets can launch registered apps across all profiles, including future additions.
 Folders, recent windows and menus are outside this trial.
-Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/8d4e74d4d460d2e1baa7b7ac49ac08f6b97845e3/tile-launcher/2.5.0-94/test-guide.md)
+Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/d04a102a61b23e30cc1a0727048affa4fa2bc528/tile-launcher/2.5.0-95/test-guide.md)
 before installing a local root certificate on your tablet.
 The stable channel stays on [2.4.0 (90)](https://github.com/colaH16/tile-launcher/releases/tag/v2.4.0).
 
