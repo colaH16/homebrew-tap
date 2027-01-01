@@ -1,0 +1,19 @@
+{
+  "version": "2.5.0",
+  "build": "98",
+  "channel": "dev",
+  "source_revision": "0d9756f626d3ff65836b81dec7250047709efc7d",
+  "source_base": "4c3137a79c139ed3f6cf2bf1d584ba070bea94e2",
+  "source_patch_sha256": "fcd7d3eeb210343b3524d5eba7391f8aa3381811965c8e8bd198f251bb44ee92",
+  "compressed_source_patch_sha256": "0595092f5585e2fc3e2a021af49398b25d7458c6b55886ff264aedaa34132d90",
+  "source_recovery": "Apply decompressed source.patch.gz to source-base.txt commit. Build with TILE_LAUNCHER_REMOTE=1 TILE_LAUNCHER_MENU_EXECUTION_DIAGNOSTICS=1 ./scripts/build.sh. Developer ID signing with the application identifier is required for the Secure Enclave key.",
+  "signing": "developer-id",
+  "notarized": false,
+  "remote_trial": true,
+  "diagnostics": true,
+  "menu_execution_diagnostics": true,
+  "menu_capture_diagnostics": false,
+  "profile_diagnostics": false,
+  "stable_eligible": false,
+  "production_publish_allowed": false
+}

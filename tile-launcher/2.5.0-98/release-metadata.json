@@ -1,0 +1,16 @@
+{
+  "repository": "colaH16/tile-launcher",
+  "config": {
+    "version": "2.5.0",
+    "build": "98",
+    "architecture": "arm64",
+    "minimum_macos": "26.0",
+    "prerelease": false
+  },
+  "source_revision": "0d9756f626d3ff65836b81dec7250047709efc7d",
+  "signing": "developer-id",
+  "local_only": false,
+  "toolchain": "Xcode 27.2\nBuild version 27B5038j",
+  "archive": "Tile-Launcher-2.5.0-arm64-unnotarized.zip",
+  "archive_sha256": "3ea00746530d977c0bd896d7d9367eea44356a5b37a58fe2e6c4418793279323"
+}
