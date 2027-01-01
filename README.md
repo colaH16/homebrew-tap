@@ -65,7 +65,7 @@ fork's [release](https://github.com/colaH16/UxPlay/releases/tag/v1.73.7-cola.1).
 | `obs-dock-group` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `obs-dock-group@dev` | [OBS Dock Group](https://github.com/colaH16/obs-dock-group/releases/tag/v0.1.0-dev.4) — Notarized 0.1.0 build 4 for Apple Silicon, OBS 33.1.0-beta1 and Qt 6.11.1. |
 | `tile-launcher` | [Tile Launcher](https://github.com/colaH16/tile-launcher) — Option-key tile overlay launcher. Notarized release from GitHub. Apple Silicon, macOS 26+. |
-| `tile-launcher@dev` | Signed, unnotarized 2.5.0 (98) tablet remote trial with recent windows and connected device status. Shares settings with stable. |
+| `tile-launcher@dev` | Signed, unnotarized 2.5.0 (99) tablet remote trial with active app menus and recent windows. Shares settings with stable. |
 | `xld` | X Lossless Decoder. Kept here because `homebrew/cask` disabled it on 2026-09-01 (`:fails_gatekeeper_check`). |
 
 ### ColaDeck preview
@@ -220,15 +220,17 @@ for output limitations, recovery and removal.
 
 ### tile-launcher@dev
 
-Tile Launcher 2.5.0 (98) is a Developer ID signed, unnotarized trial.
+Tile Launcher 2.5.0 (99) is a Developer ID signed, unnotarized trial.
 The tablet remote is off by default. Use Settings → General or right-click the menu bar icon.
-Reload the tablet web app after upgrading to see recent windows.
+Reload the tablet web app after upgrading to see the active app’s menu tiles.
 App access requires separate approval on the Mac for each trusted tablet.
 Approved tablets can launch registered apps across all profiles, including future additions.
 **Previously approved tablets also receive window titles and can switch windows.**
 Titles may contain document names or email subjects. Revoke app access before upgrading to stop sharing.
-Folders and menus are outside this trial.
-Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/96cc745b7d8b9feb5815ef55b883acc69858e13d/tile-launcher/2.5.0-98/test-guide.md)
+**Existing approval now also allows running menu commands in the active Mac app.**
+A single tap may delete, send, or quit. Revoke access before upgrading if needed.
+Folders and Trash are outside this trial.
+Read the [setup and certificate removal guide](https://github.com/colaH16/homebrew-tap/blob/368668ed3c9118f517330df9bdaf92e9595b6196/tile-launcher/2.5.0-99/test-guide.md)
 before installing a local root certificate on your tablet.
 The stable channel stays on [2.4.0 (90)](https://github.com/colaH16/tile-launcher/releases/tag/v2.4.0).
 

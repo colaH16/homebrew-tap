@@ -1,8 +1,8 @@
 cask "tile-launcher@dev" do
-  version "2.5.0,98"
-  sha256 "3ea00746530d977c0bd896d7d9367eea44356a5b37a58fe2e6c4418793279323"
+  version "2.5.0,99"
+  sha256 "8d58a995ad8849480e240f732cef21bf49dacc1c7bd1001d210b49e943f9147e"
 
-  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/96cc745b7d8b9feb5815ef55b883acc69858e13d/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
+  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/368668ed3c9118f517330df9bdaf92e9595b6196/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"
@@ -25,6 +25,8 @@ cask "tile-launcher@dev" do
     The optional tablet remote requires per-device approval on the Mac.
     Approved tablets can launch apps in all profiles, including future additions.
     Existing app approvals also allow viewing recent window titles and switching windows.
+    Previously approved tablets can now run menus in the active app, including delete, send, or quit.
+    Revoke access on the Mac before upgrading if you do not want to grant this control.
     Reload the tablet web app after upgrading.
     Check the certificate fingerprint before trusting the local root on a tablet.
     Both channels share the app location and settings.
