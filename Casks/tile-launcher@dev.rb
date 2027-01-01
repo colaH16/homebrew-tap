@@ -1,8 +1,8 @@
 cask "tile-launcher@dev" do
-  version "2.5.0,93"
-  sha256 "e2f16d7ebd56680acb70e28a8c3a478fbf7220e6946888b11a26ebc2d9c59780"
+  version "2.5.0,94"
+  sha256 "85a1e41dbd4376c7d07e9aa43187e432d3772b4d5fc39a46af2dd52ff091589c"
 
-  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/5e46063fb72d72bb14fdf0ae19a7985a2863aa70/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
+  url "https://raw.githubusercontent.com/colaH16/homebrew-tap/8d4e74d4d460d2e1baa7b7ac49ac08f6b97845e3/tile-launcher/#{version.csv.first}-#{version.csv.second}/Tile-Launcher-#{version.csv.first}-arm64-unnotarized.zip"
   name "Tile Launcher Dev"
   desc "Development test build of the Option-key tile overlay launcher"
   homepage "https://github.com/colaH16/tile-launcher"
@@ -22,7 +22,8 @@ cask "tile-launcher@dev" do
   # Shares the stable app's settings; intentionally no zap stanza.
   caveats <<~EOS
     This Developer ID signed trial build is not notarized.
-    Settings > General includes an optional tablet remote with virtual tiles only.
+    The optional tablet remote requires per-device approval on the Mac.
+    Approved tablets can launch apps in all profiles, including future additions.
     Check the certificate fingerprint before trusting the local root on a tablet.
     Both channels share the app location and settings.
     To switch channels, uninstall without --zap.
